@@ -10,21 +10,15 @@ Pod::Spec.new do |s|
   s.license        = package['license']
   s.author         = package['author']
   s.homepage       = package['homepage']
-  s.platform       = :ios, '13.4'
+  s.platform       = :ios, '14.0'
   s.swift_version  = '5.4'
   s.source         = { git: 'https://github.com/YoussefHenna/expo-enode-link-sdk' }
   s.static_framework = true
 
   s.dependency 'ExpoModulesCore'
+  s.dependency 'EnodeLinkKit'
 
   s.source_files = "**/*.{h,c,m,swift}"
-  s.exclude_files = ["Frameworks/*.xcframework/**/*.h"]
-  s.preserve_paths = [
-    "Frameworks/*.xcframework",
-    "**/*.h",
-    "Frameworks/*.xcframework/**/*.h"
-  ]
-  s.vendored_frameworks='Frameworks/LinkKit.xcframework'
 
   # Swift/Objective-C compatibility
   s.pod_target_xcconfig = {
