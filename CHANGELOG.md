@@ -4,7 +4,7 @@
 
 ### 🛠 Breaking changes
 
-- iOS: the vendored `LinkKit.xcframework` has been removed. Apps must now declare the `EnodeLinkKit` pod themselves (recommended via the `extraPods` field of `expo-build-properties` — see the README).
+- iOS: minimum deployment target is now 14.0, and the vendored `LinkKit.xcframework` has been removed. Apps must now declare the `EnodeLinkKit` pod themselves (recommended via the `extraPods` field of `expo-build-properties` — see the README).
 
 ### 🎉 New features
 
